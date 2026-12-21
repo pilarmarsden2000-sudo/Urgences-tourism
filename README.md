@@ -25,8 +25,8 @@ How strongly do seasonal tourist flows shape emergency department activity in Fr
 You need [uv](https://docs.astral.sh/uv/) and Git.
 
 ```bash
-git clone <https://github.com/pilarmarsden2000-sudo/Urgences-tourism>
-cd urgences-tourism
+git clone https://github.com/pilarmarsden2000-sudo/Urgences-tourism
+cd Urgences-tourism
 uv sync
 uv run jupyter notebook analysis.ipynb
 ```
